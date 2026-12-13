@@ -3,6 +3,9 @@
 > 为 MicroPython 板卡打造的双栏图形化文件管理器。拖拽、批量传输、压缩加速，
 > 底层由 [mpytool](https://github.com/cortexm/mpytool) 驱动。
 
+> **注意：本项目完全由 DeepSeek-V4.1-Flash 制作**
+
+
 ![已连接设备](screenshots/connected.png)
 
 上传与下载都有独立进度条、速度、剩余时间，并且支持取消：
